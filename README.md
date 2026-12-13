@@ -1,17 +1,17 @@
-[TR — Türkçe](#tr) | [EN — English](#en)
+[EN — English](#en) | [TR — Türkçe](#tr)
 
 <a id="en"></a>
 
 # Packet Tracer Labs
 
-Four Packet Tracer labs I worked on for network configuration practice. Each project has its own folder containing the network file, topology image, requirements, and verification details.
+This repository contains the Cisco Packet Tracer projects I worked on to practice network configuration. Each project has its own folder containing the network file, topology image, requirements, and verification details.
 
 | Project | Technical scope |
 | --- | --- |
-| [01 — VLAN, VLSM and SSH Management](vlan-vlsm-ssh/) | VLSM, native VLAN99, trunks, management interfaces and SSHv2 |
-| [02 — Inter-VLAN Routing and OSPF](inter-vlan-ospf/) | Five subnets, VLANs, 802.1Q, OSPF Area 0 |
-| [03 — VLAN, RIPv2 and ACL](vlan-rip-acl/) | Five VLANs, RIP version 2 and client-based access control |
-| [04 — OSPF and Service-Based ACLs](ospf-acl/) | OSPF Area 0, passive-interface and service-based ACLs |
+| [VLAN, VLSM and SSH Management](vlan-vlsm-ssh/) | VLSM, native VLAN99, trunks, management interfaces and SSHv2 |
+| [Inter-VLAN Routing and OSPF](inter-vlan-ospf/) | Five subnets, VLANs, 802.1Q, OSPF Area 0 |
+| [VLAN, RIPv2 and ACL](vlan-rip-acl/) | Five VLANs, RIP version 2 and client-based access control |
+| [OSPF and Service-Based ACLs](ospf-acl/) | OSPF Area 0, passive-interface and service-based ACLs |
 
 ## Files
 
@@ -29,31 +29,30 @@ Live checks cover ICMP, SSH, HTTP/HTTPS, and FTP login/directory listing. Each p
 
 ---
 
-[TR — Türkçe](#tr) | [EN — English](#en)
+[EN — English](#en) | [TR — Türkçe](#tr)
 
 <a id="tr"></a>
 
 # Packet Tracer Labs
 
-Ağ yapılandırma pratiği kapsamında ele aldığım dört Packet Tracer laboratuvarı. Her proje; ağ dosyası, topoloji görüntüsü, gereksinimler ve doğrulama bilgileriyle ayrı klasörde yer alır.
+Bu proje deposunda, ağ yapılandırma pratiği kapsamında üzerinde çalıştığım Cisco Packet Tracer projeleri yer almaktadır. Her proje; ağ dosyası, topoloji görüntüsü, gereksinimler ve doğrulama bilgileriyle ayrı bir klasörde yer alır.
 
 | Proje | Teknik kapsam |
 | --- | --- |
-| [01 — VLAN, VLSM ve SSH Yönetimi](01-vlan-vlsm-ssh/) | VLSM, native VLAN99, trunk, yönetim arayüzleri ve SSHv2 |
-| [02 — VLAN’lar Arası Yönlendirme ve OSPF](02-inter-vlan-ospf/) | Beş alt ağ, VLAN, 802.1Q, OSPF Area 0 |
-| [03 — VLAN, RIPv2 ve ACL](03-vlan-rip-acl/) | Beş VLAN, RIP version 2 ve istemci bazlı erişim kontrolü |
-| [04 — OSPF ve Servis Bazlı ACL](04-ospf-acl/) | OSPF Area 0, passive-interface ve servis bazlı ACL |
+| [VLAN, VLSM ve SSH Yönetimi](vlan-vlsm-ssh/) | VLSM, native VLAN99, trunk, yönetim arayüzleri ve SSHv2 |
+| [VLAN’lar Arası Yönlendirme ve OSPF](inter-vlan-ospf/) | Beş alt ağ, VLAN, 802.1Q, OSPF Area 0 |
+| [VLAN, RIPv2 ve ACL](vlan-rip-acl/) | Beş VLAN, RIP version 2 ve istemci bazlı erişim kontrolü |
+| [OSPF ve Servis Bazlı ACL](ospf-acl/) | OSPF Area 0, passive-interface ve servis bazlı ACL |
 
 ## Dosyalar
 
-- Projeye ait `.pkt` dosyas?: Cisco Packet Tracer ile açılabilen ağ dosyası.
+- Projeye ait `.pkt` dosyası: Cisco Packet Tracer ile açılabilen ağ dosyası.
 - `README.md`: proje tanımı, senaryo hedefleri, yapılandırmalar ve doğrulama sonuçları.
 - `configs/`: router ve switch yapılandırmaları.
 - `images/topology.png`: uygulamada açılan ağın görüntüsü.
 - `tests/`: README’deki canlı kontrollerin gerçek çıktıları.
 
-Ortam: Cisco Packet Tracer **8.2.2** versiyonunu kullandım. Her projenin README dosyasında test yöntemi, beklenen sonuç ve gerçek çıktı bulunur.
-
+Ortam: Cisco Packet Tracer **8.2.2** sürümünü kullandım. Her projenin README dosyasında test yöntemi, beklenen sonuç ve gerçek çıktı bulunur.
 
 ## Doğrulama özeti
 
