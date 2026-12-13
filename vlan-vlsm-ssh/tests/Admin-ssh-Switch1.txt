@@ -1,0 +1,10 @@
+C:\>ssh -l admin 192.168.26.124
+
+Password: cisco
+
+
+
+Switch1>
+Switch1>exit
+
+[Connection to 192.168.26.124 closed by foreign host]
