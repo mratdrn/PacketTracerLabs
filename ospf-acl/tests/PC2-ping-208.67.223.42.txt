@@ -1,0 +1,12 @@
+C:\>ping 208.67.223.42
+
+Pinging 208.67.223.42 with 32 bytes of data:
+
+Reply from 192.168.20.1: Destination host unreachable.
+Reply from 192.168.20.1: Destination host unreachable.
+Reply from 192.168.20.1: Destination host unreachable.
+Reply from 192.168.20.1: Destination host unreachable.
+
+Ping statistics for 208.67.223.42:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+

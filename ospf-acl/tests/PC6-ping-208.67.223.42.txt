@@ -1,0 +1,14 @@
+C:\>ping 208.67.223.42
+
+Pinging 208.67.223.42 with 32 bytes of data:
+
+Reply from 208.67.223.42: bytes=32 time<1ms TTL=126
+Reply from 208.67.223.42: bytes=32 time<1ms TTL=126
+Reply from 208.67.223.42: bytes=32 time<1ms TTL=126
+Reply from 208.67.223.42: bytes=32 time<1ms TTL=126
+
+Ping statistics for 208.67.223.42:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+

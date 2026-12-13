@@ -1,0 +1,12 @@
+C:\>ftp 208.67.223.42
+Trying to connect...208.67.223.42
+
+%Error opening ftp://208.67.223.42/ (Timed out)
+.
+
+
+
+(Disconnecting from ftp server)
+
+
+
