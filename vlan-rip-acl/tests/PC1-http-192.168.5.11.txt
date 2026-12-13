@@ -1,0 +1,30 @@
+﻿{
+    "Device":  "PC1",
+    "Url":  "http://192.168.5.11",
+    "Page":  [
+                 {
+                     "Name":  "",
+                     "Type":  "ControlType.Group",
+                     "Class":  "CWorkstationWebView",
+                     "Value":  ""
+                 },
+                 {
+                     "Name":  "",
+                     "Type":  "ControlType.Custom",
+                     "Class":  "",
+                     "Value":  ""
+                 },
+                 {
+                     "Name":  "",
+                     "Type":  "ControlType.Custom",
+                     "Class":  "",
+                     "Value":  ""
+                 },
+                 {
+                     "Name":  "Request Timeout",
+                     "Type":  "ControlType.Text",
+                     "Class":  "",
+                     "Value":  ""
+                 }
+             ]
+}

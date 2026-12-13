@@ -1,0 +1,12 @@
+C:\>ftp 192.168.5.11
+Trying to connect...192.168.5.11
+
+%Error opening ftp://192.168.5.11/ (Timed out)
+.
+
+
+
+(Disconnecting from ftp server)
+
+
+
